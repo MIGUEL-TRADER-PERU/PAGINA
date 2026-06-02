@@ -1,0 +1,132 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Historial de Estudios</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e88e5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th,
+        table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #1e88e5;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e88e5;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mi Información Académica</h1>
+    <p>Registro de estudios, cursos y certificaciones</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Datos Personales</h2>
+        <p><strong>Nombre:</strong> Tu Nombre</p>
+        <p><strong>Correo:</strong> correo@ejemplo.com</p>
+        <p><strong>Profesión:</strong> Tu Profesión</p>
+    </div>
+
+    <div class="card">
+        <h2>Formación Académica</h2>
+        <table>
+            <tr>
+                <th>Institución</th>
+                <th>Programa</th>
+                <th>Año</th>
+            </tr>
+            <tr>
+                <td>Universidad Ejemplo</td>
+                <td>Ingeniería de Sistemas</td>
+                <td>2020</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Cursos y Certificaciones</h2>
+        <table>
+            <tr>
+                <th>Curso</th>
+                <th>Institución</th>
+                <th>Año</th>
+            </tr>
+            <tr>
+                <td>Programación Web</td>
+                <td>Plataforma Online</td>
+                <td>2024</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Logros Académicos</h2>
+        <ul>
+            <li>Diploma de Honor</li>
+            <li>Certificación en Desarrollo Web</li>
+            <li>Participación en congresos académicos</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 - Mi Historial Académico
+</footer>
+
+</body>
+</html>
+```
